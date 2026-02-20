@@ -1,0 +1,329 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    background-image: url("london.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* MAIN CONTAINER */
+#maincontent {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ================= HEADER ================= */
+#header {
+    color: red;
+    padding: 20px 40px;
+    border-bottom: 2px solid rgba(177, 173, 173, 0.5);
+}
+
+#header .header-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#header img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid black;
+}
+
+#header h1 {
+    font-size: 32px;
+}
+
+/* ================= NAVIGATION ================= */
+#navigation {
+    border-bottom: 2px solid rgba(177, 173, 173, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+#navigation a {
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+    font-size: larger;
+}
+
+#navigation a:active {
+    transform: scale(0.95);
+}
+
+/* ================= CONTENT ================= */
+#content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* ================= HOME ================= */
+
+#home-box {
+    max-width: 650px;
+    background-color: transparent;
+    padding: 45px 55px;
+    border-radius: 18px;
+    border: 6px solid red;
+    text-align: center;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.3);
+}
+
+#home-box h1 {
+    color: yellow;
+    margin-bottom: 15px;
+    font-size: 40px;
+}
+
+#home-box .tagline {
+    font-size: 24px;
+    font-weight: bold;
+    color: yellow;
+    margin-bottom: 20px;
+}
+
+#home-box p {
+    font-size: 25px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    color: yellow;
+    font-style: oblique;
+    font-weight: bolder;
+}
+#home-box a{
+    text-decoration: solid;
+    color: yellow;
+    font-weight: bold;
+}
+
+/* ================= LOGIN ================= */
+
+#login-box {
+    width: 100%;
+    max-width: 340px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 22px 25px;
+    border-radius: 14px;
+    border: 4px solid rgb(92, 89, 89);
+    text-align: center;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+}
+
+#login-box h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: rgb(180, 163, 163);
+}
+
+#login-box input {
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    border: 2px solid rgb(160, 157, 157);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+#login-box input:focus {
+    border-color: #706868;
+    box-shadow: 0 0 6px rgba(112, 104, 104, 0.6);
+}
+
+#submit {
+    width: 100%;
+    padding: 9px;
+    margin-top: 6px;
+    background-color: transparent;
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+    border: 3px solid rgb(160, 157, 157);
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#submit:hover {
+    background-color: #8c8383;
+    transform: translateY(-2px);
+}
+
+#submit:active {
+    transform: scale(0.95);
+}
+
+/* ================= REGISTER ================= */
+
+#register_box {
+    width: 100%;
+    max-width: 360px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 22px 25px;
+    border-radius: 14px;
+    border: 4px solid rgb(92, 89, 89);
+    text-align: center;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+}
+
+#register_box h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: rgb(180, 163, 163);
+}
+
+#register_box input {
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    border: 2px solid rgb(160, 157, 157);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+#register_box input:focus {
+    border-color: #706868;
+    box-shadow: 0 0 6px rgba(112, 104, 104, 0.6);
+}
+
+/* FIXED REGISTER BUTTON */
+#registerBtn {
+    width: 100%;
+    padding: 9px;
+    margin-top: 6px;
+    background-color: transparent;
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+    border: 3px solid rgb(160, 157, 157);
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#registerBtn:hover {
+    background-color: #8c8383;
+    transform: translateY(-2px);
+}
+
+#registerBtn:active {
+    transform: scale(0.95);
+}
+
+#register_box a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    font-size: 14px;
+}
+
+#register_box a:hover {
+    color: #706868;
+    text-decoration: underline;
+}
+
+/* ================= REGISTER PAGE LAYOUT ================= */
+
+#register-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+}
+
+/* REGISTERED INFO BOX */
+
+#output-box {
+    width: 100%;
+    max-width: 420px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 22px 25px;
+    border-radius: 14px;
+    border: 4px solid rgb(92, 89, 89);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+    min-height: 260px;
+}
+
+#output-box h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: rgb(180, 163, 163);
+}
+
+/* INPUT ERROR */
+
+.input-error {
+    border: 2px solid red !important;
+    background-color: #ffe6e6;
+}
+
+/* ================= FOOTER ================= */
+
+#footer {
+    padding: 20px;
+    border-top: 2px solid rgba(177, 173, 173, 0.5);
+    text-align: center;
+}
+
+#footer_content {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+#footer_content a {
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+}
+
+#footer_content a:hover {
+    text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media screen and (max-width: 768px) {
+
+    #register-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #output-box {
+        max-width: 360px;
+    }
+
+    #header h1 {
+        font-size: 28px;
+    }
+}
